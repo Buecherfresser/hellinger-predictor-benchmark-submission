@@ -13,7 +13,6 @@ build/
 # Office lockfiles and ad-hoc logs
 ~$*
 *.log
-!reproducibility/**/*.log
 
 # Rebuildable QASM sources (labels/features/pickles are included)
 data/hellinger/qasm/
