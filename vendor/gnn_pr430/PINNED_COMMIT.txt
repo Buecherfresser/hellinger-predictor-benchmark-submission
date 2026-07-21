@@ -1,0 +1,7 @@
+Source: https://github.com/munich-quantum-toolkit/predictor/pull/430
+Fork: https://github.com/antotu/predictor-gnn
+Branch: gnn-branch
+Pinned commit: ac1930054a357489d93c28784f4bf86227ef35cb
+
+Vendored files:
+- gnn.py (GraphConvolutionSage + GNN from PR #430)

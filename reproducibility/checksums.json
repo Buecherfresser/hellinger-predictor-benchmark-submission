@@ -1,0 +1,97 @@
+[
+  {
+    "path": "data/hellinger/manifest.json",
+    "sha256": "a31388629ea8c4bde9a1d8c2911795810c1af858c4ec9c100b8d333afb7a4621",
+    "bytes": 4730
+  },
+  {
+    "path": "data/hellinger/splits.npz",
+    "sha256": "bd482ea6aea737c446da899a6052e7a93dc82f281f1cfbd3ca6cd598b474c002",
+    "bytes": 3006
+  },
+  {
+    "path": "data/hellinger/features_matrix.npz",
+    "sha256": "d8790d6691ae02ef3ccdacc31a6a21eeb8941a57c6db50d0b4feb19f441f2e36",
+    "bytes": 18520
+  },
+  {
+    "path": "data/hellinger/graphs.pkl",
+    "sha256": "1cb6f332647897d730db59ad0b12ae98876322b6291f00567c54ad3bd7f13be8",
+    "bytes": 5811537
+  },
+  {
+    "path": "data/hellinger/sequences.pkl",
+    "sha256": "d495ba816e5929260afcf7ef55284c27d141cdeb2ef80d926e6f36f0911ec125",
+    "bytes": 1490823
+  },
+  {
+    "path": "data/hellinger/labels.csv",
+    "sha256": "4291eccf7a49263687515812d1a51e68e2c2920c65d622daefec71629b80b10a",
+    "bytes": 24885
+  },
+  {
+    "path": "results/comparison.csv",
+    "sha256": "1a5d01973ca21ae66b6438f03f0a688df20f6d4f8b89b21036c71e47bd2ca4f4",
+    "bytes": 436
+  },
+  {
+    "path": "results/gnn/model.pt",
+    "sha256": "e84e3fe05a68443b1e249fd32aed61a572dbea84fef724288289de17fd5e41a6",
+    "bytes": 43561
+  },
+  {
+    "path": "results/gnn/hparams.json",
+    "sha256": "5434272d836fa768b44fcf87bfd84076e8459d87849eb1520840f6752d119653",
+    "bytes": 494
+  },
+  {
+    "path": "results/gnn/test_pred.npy",
+    "sha256": "025b7f2ebf2ae1714393e89705b82d8db0c2aeb196a60905177d4384c0e061f4",
+    "bytes": 336
+  },
+  {
+    "path": "results/gnn/test_true.npy",
+    "sha256": "74c5c85a8b75eaa2190768fdaf298321c6d1af12936b9553c6b31bdbbb38fd96",
+    "bytes": 544
+  },
+  {
+    "path": "results/transformer/model.pt",
+    "sha256": "72c7099e55553550f51f2ad88c688d267ff8ff7126e892c8eb70f5badb680311",
+    "bytes": 436604
+  },
+  {
+    "path": "results/transformer/hparams.json",
+    "sha256": "a76aa8e56f98c71403497984d96f59aaf4ee45c0dd8e3ec2c43567a4e00f0003",
+    "bytes": 431
+  },
+  {
+    "path": "results/transformer/test_pred.npy",
+    "sha256": "0d5d5293e26a7d47f9ba9c5e79eb1cc1e07e8ef2e9a3e07334eceeea5a9f03f1",
+    "bytes": 336
+  },
+  {
+    "path": "results/transformer/test_true.npy",
+    "sha256": "74c5c85a8b75eaa2190768fdaf298321c6d1af12936b9553c6b31bdbbb38fd96",
+    "bytes": 544
+  },
+  {
+    "path": "results/rf/model.joblib",
+    "sha256": "1a5a03d945f529d26be138580073470c941bf8dc5642fd011b9391f513413676",
+    "bytes": 3912337
+  },
+  {
+    "path": "results/rf/hparams.json",
+    "sha256": "aed8268fab93fba3f78ddaee09b3421b90a06cac5d9089bf35f6f515513d7d9c",
+    "bytes": 397
+  },
+  {
+    "path": "reproducibility/train_gpu.log",
+    "sha256": "c027b77a0ceb0a359bf7da9e726c69cf3c73507f4660165465db01963ae6ac3d",
+    "bytes": 984
+  },
+  {
+    "path": "reproducibility/environment.txt",
+    "sha256": "a8b99c4744e58dcf8e2df35a131cd15e392419d27b5faab75641cc7980b9385b",
+    "bytes": 4613
+  }
+]

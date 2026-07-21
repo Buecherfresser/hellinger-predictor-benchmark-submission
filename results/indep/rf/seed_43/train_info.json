@@ -1,0 +1,18 @@
+{
+  "best_params": {
+    "n_estimators": 94,
+    "max_depth": 29,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0
+  },
+  "val_metrics": {
+    "mae": 0.0831195653667203,
+    "rmse": 0.11955987499070975,
+    "r2": 0.8383375811465366,
+    "pearson_r": 0.9246770373301693,
+    "spearman_rho": 0.855933849262774
+  },
+  "n_trials": 80,
+  "model": "random_forest"
+}

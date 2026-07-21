@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.ipynb_checkpoints/
+
+# Office lockfiles and ad-hoc logs
+~$*
+*.log
+!reproducibility/**/*.log
+
+# Rebuildable QASM sources (labels/features/pickles are included)
+data/hellinger/qasm/
+data/hellinger_indep/qasm/

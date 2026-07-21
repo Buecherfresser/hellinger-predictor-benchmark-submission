@@ -1,0 +1,20 @@
+{
+  "best_params": {
+    "n_estimators": 300,
+    "max_depth": 10,
+    "learning_rate": 0.06022933588214881,
+    "subsample": 0.619476348195254,
+    "colsample_bytree": 0.9057411070821427,
+    "min_child_weight": 1,
+    "reg_lambda": 0.11824662456335702
+  },
+  "val_metrics": {
+    "mae": 0.10292230016070125,
+    "rmse": 0.15234627039228466,
+    "r2": 0.7242467556785224,
+    "pearson_r": 0.8515556924785534,
+    "spearman_rho": 0.7323249546687072
+  },
+  "n_trials": 80,
+  "model": "xgboost"
+}

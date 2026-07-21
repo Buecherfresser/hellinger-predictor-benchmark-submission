@@ -1,0 +1,21 @@
+{
+  "best_params": {
+    "d_model": 96,
+    "num_layers": 2,
+    "dropout": 0.24870775011306664,
+    "lr": 0.0008151561984631033,
+    "batch_size": 16
+  },
+  "val_metrics": {
+    "mae": 0.14055946452418472,
+    "rmse": 0.17999299760928414,
+    "r2": 0.5004328210717873,
+    "pearson_r": 0.7079902792600815,
+    "spearman_rho": 0.703076923076923
+  },
+  "n_trials": 80,
+  "model": "transformer",
+  "n_gate_types": 27,
+  "max_len": 205,
+  "pooling": "sum"
+}

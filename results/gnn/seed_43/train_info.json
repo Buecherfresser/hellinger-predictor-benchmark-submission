@@ -1,0 +1,22 @@
+{
+  "best_params": {
+    "hidden_dim": 32,
+    "num_conv_wo_resnet": 3,
+    "num_resnet_layers": 2,
+    "dropout": 0.05974328944866289,
+    "lr": 0.0008721063966804384,
+    "bidirectional": true,
+    "sag_pool": true,
+    "mlp": "64,32",
+    "batch_size": 16
+  },
+  "val_metrics": {
+    "mae": 0.1126810193933905,
+    "rmse": 0.15017963490121417,
+    "r2": 0.5733903856505009,
+    "pearson_r": 0.7821897999172226,
+    "spearman_rho": 0.608332761578286
+  },
+  "n_trials": 80,
+  "model": "gnn"
+}

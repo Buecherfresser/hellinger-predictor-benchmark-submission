@@ -1,0 +1,162 @@
+# Host
+f898da58e6d7
+2026-07-16T11:35:27+00:00
+Linux f898da58e6d7 6.14.0-33-generic #33~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep 19 17:02:30 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+
+# GPU
+Thu Jul 16 11:35:27 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.195.03             Driver Version: 570.195.03     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   27C    P8             16W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+# Python / Torch
+python 3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]
+torch 2.11.0+cu128
+cuda 12.8
+cuda_available True
+device NVIDIA L4
+capability (8, 9)
+
+# Packages
+absl-py==2.5.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.1
+aiosignal==1.4.0
+alembic==1.18.5
+annotated-doc==0.0.4
+annotated-types==0.7.0
+antlr4-python3-runtime==4.13.2
+attrs==26.1.0
+bqskit==1.2.1
+bqskitrs==0.4.1
+certifi==2026.6.17
+cffi==2.1.0
+charset-normalizer==3.4.9
+cloudpickle==3.1.2
+colorlog==6.10.1
+contourpy==1.3.3
+cryptography==49.0.0
+cuda-bindings==12.9.4
+cuda-pathfinder==1.2.2
+cuda-toolkit==12.8.1
+cycler==0.12.1
+dill==0.4.1
+farama-notifications==0.0.6
+filelock==3.29.0
+fonttools==4.63.0
+frozenlist==1.8.0
+fsspec==2026.4.0
+graphviz==0.21
+greenlet==3.5.3
+grpcio==1.82.1
+gymnasium==1.3.0
+-e file:///root/hellinger-bench
+ibm-cloud-sdk-core==3.26.0
+ibm-platform-services==0.76.0
+ibm-quantum-schemas==0.9.20260612
+idna==3.18
+jinja2==3.1.6
+joblib==1.5.3
+kiwisolver==1.5.0
+lark==1.3.1
+mako==1.3.12
+markdown==3.10.2
+markdown-it-py==4.2.0
+markupsafe==3.0.3
+matplotlib==3.11.0
+mdurl==0.1.2
+mpmath==1.3.0
+mqt-bench==2.2.3
+mqt-predictor==2.4.0
+multidict==6.7.1
+narwhals==2.24.0
+networkx==3.6.1
+numpy==2.4.4
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.19.0.56
+nvidia-cufft-cu12==11.3.3.83
+nvidia-cufile-cu12==1.13.1.3
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+nvidia-cusparselt-cu12==0.7.1
+nvidia-nccl-cu12==2.28.9
+nvidia-nvjitlink-cu12==12.8.93
+nvidia-nvshmem-cu12==3.4.5
+nvidia-nvtx-cu12==12.8.90
+openqasm3==1.0.1
+optuna==4.9.0
+orjson==3.11.9
+packaging==26.2
+pandas==3.0.3
+pillow==12.2.0
+propcache==0.5.2
+protobuf==7.35.1
+psutil==7.2.2
+pybase64==1.4.3
+pycparser==3.0
+pydantic==2.13.4
+pydantic-core==2.46.4
+pygments==2.20.0
+pyjwt==2.13.0
+pyparsing==3.3.2
+pyspnego==0.12.1
+python-dateutil==2.9.0.post0
+pytket==2.18.1
+pytket-qiskit==0.77.0
+pyyaml==6.0.3
+qiskit==2.5.0
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.48.0
+qiskit-qasm3-import==0.6.0
+qwasm==1.0.1
+requests==2.34.2
+requests-ntlm==1.3.0
+rich==15.0.0
+rustworkx==0.18.0
+samplomatic==0.20.0
+sb3-contrib==2.9.0
+scikit-learn==1.9.0
+scipy==1.18.0
+setuptools==78.1.0
+shellingham==1.5.4
+six==1.17.0
+sqlalchemy==2.0.51
+stable-baselines3==2.9.0
+stevedore==5.9.0
+symengine==0.14.1
+sympy==1.14.0
+tensorboard==2.21.0
+tensorboard-data-server==0.7.2
+threadpoolctl==3.6.0
+torch==2.11.0+cu128
+torch-geometric==2.8.0
+torchvision==0.26.0+cu128
+tqdm==4.68.4
+triton==3.6.0
+typer==0.27.0
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+urllib3==2.7.0
+werkzeug==3.1.8
+xxhash==3.8.1
+yarl==1.24.2
