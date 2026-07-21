@@ -16,13 +16,13 @@ Research questions:
 
 This repo ships **code, Path B datasets (labels/splits/feature pickles), trained weights, metrics, and plots**. You can inspect results and re-run `eval` without retraining.
 
-| Path | Contents |
-| --- | --- |
-| `src/hellinger_bench/` | Installable package + `hellinger-bench` CLI |
-| `data/hellinger/` | Compiled Path B labels, splits, feature matrices, graph/sequence pickles |
-| `data/hellinger_indep/` | Logical-circuit (indep) evaluation set |
-| `results/` | Multi-seed model weights, predictions, `comparison.csv` / `.json`, plots |
-| `Hellinger_Predictor_Benchmark_15min.pdf` | Short presentation |
+| Path                                      | Contents                                                                 |
+| ----------------------------------------- | ------------------------------------------------------------------------ |
+| `src/hellinger_bench/`                    | Installable package + `hellinger-bench` CLI                              |
+| `data/hellinger/`                         | Compiled Path B labels, splits, feature matrices, graph/sequence pickles |
+| `data/hellinger_indep/`                   | Logical-circuit (indep) evaluation set                                   |
+| `results/`                                | Multi-seed model weights, predictions, `comparison.csv` / `.json`, plots |
+| `Hellinger_Predictor_Benchmark_15min.pdf` | Short presentation                                                       |
 
 ## Data caveat (Path B)
 
@@ -59,12 +59,4 @@ Quick smoke: `--n-seeds 1`. Full pipeline script: `./scripts/run_all.sh`.
 
 ## Compute
 
-Apple Silicon (MPS) or CPU is enough. RF / XGBoost: minutes. GNN / Transformer with 80 trials: a few hours on MPS/CPU. CUDA helps if you use a PyTorch CUDA build and set `CUDA_VISIBLE_DEVICES`.
-
-## Scope
-
-We do **not** book real QPUs, retrain RL compilers, or use a pretrained Transformer. The Transformer is small and trained from scratch so the graph-vs-sequence comparison stays fair.
-
-## License
-
-MIT — see [`LICENSE`](LICENSE).
+I've trained on two L40s in around an hour.
